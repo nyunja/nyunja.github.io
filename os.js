@@ -17,6 +17,7 @@
   var EMAIL = 'Nyunja.jp@gmail.com';
   var GITHUB = 'https://github.com/nyunja';
   var LINKEDIN = 'https://linkedin.com/in/nyunja';
+  var X_URL = 'https://x.com/jpnyunja';
 
   /* ------------------------------------------------------------------ */
   /* Icons (48×48, line art + accent fill)                               */
@@ -626,7 +627,8 @@
       },
       contact: function () {
         print('email     ' + link('mailto:' + EMAIL, EMAIL) + '\nphone     ' + link('tel:+254713588004', '+254 713 588004') +
-          '\ngithub    ' + link(GITHUB, 'github.com/nyunja') + '\nlinkedin  ' + link(LINKEDIN, 'linkedin.com/in/nyunja'));
+          '\ngithub    ' + link(GITHUB, 'github.com/nyunja') + '\nlinkedin  ' + link(LINKEDIN, 'linkedin.com/in/nyunja') +
+          '\nx         ' + link(X_URL, '@jpnyunja'));
       },
       resume: function () { openApp('resume'); print('opening Resume.pdf…', 't-dim'); },
       neofetch: function () {
