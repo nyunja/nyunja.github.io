@@ -196,7 +196,7 @@ This project is open source and available under the MIT License.
 - Email: Nyunja.jp@gmail.com
 - GitHub: [@nyunja](https://github.com/nyunja)
 - LinkedIn: [nyunja](https://linkedin.com/in/nyunja)
-- Location: Kisumu, Kenya
+- Location: Nairobi, Kenya
 
 ## 🙏 Acknowledgments
 

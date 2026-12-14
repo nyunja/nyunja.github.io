@@ -159,7 +159,7 @@
     var card = el('div', { class: 'home-card' },
       '<div class="home-time" data-clock="time"></div>' +
       '<p>John Paul Nyunja · <strong>Full-stack engineer</strong></p>' +
-      '<p class="muted">Go · TypeScript · PostgreSQL — Kisumu, Kenya. Tap an app to explore, or <a href="?classic">switch to classic view</a>.</p>');
+      '<p class="muted">Go · TypeScript · PostgreSQL — Nairobi, Kenya. Tap an app to explore, or <a href="?classic">switch to classic view</a>.</p>');
     desktop.appendChild(card);
 
     iconsEl = el('div', { class: 'icons', role: 'list', 'aria-label': 'Desktop' });
@@ -175,7 +175,7 @@
       iconsEl.appendChild(b);
     });
     desktop.appendChild(iconsEl);
-    desktop.appendChild(el('div', { class: 'wordmark', 'aria-hidden': 'true' }, 'Nyunja<br>OS<small>v1.0 · kisumu build</small>'));
+    desktop.appendChild(el('div', { class: 'wordmark', 'aria-hidden': 'true' }, 'Nyunja<br>OS<small>v1.0 · nairobi build</small>'));
 
     // Icon interaction: single click selects, double-click / Enter opens. Phones: tap opens.
     iconsEl.addEventListener('click', function (e) {
@@ -581,7 +581,7 @@
         ].join('\n'));
       },
       whoami: function () {
-        print('<span class="t-acc">John Paul Nyunja</span> — full-stack software engineer\nGo · TypeScript · Next.js · PostgreSQL · Docker\nKisumu, Kenya · <span class="t-ok">available for work</span>');
+        print('<span class="t-acc">John Paul Nyunja</span> — full-stack software engineer\nGo · TypeScript · Next.js · PostgreSQL · Docker\nNairobi, Kenya · <span class="t-ok">available for work</span>');
       },
       ls: function (args) {
         if (args[0] && args[0].replace(/\/$/, '') === 'projects') return cmds.projects();
@@ -634,7 +634,7 @@
         print([
           '<span class="t-acc">  ███╗   ██╗</span>   <span class="t-acc">guest</span>@<span class="t-acc">nyunja</span>',
           '<span class="t-acc">  ████╗  ██║</span>   ---------------',
-          '<span class="t-acc">  ██╔██╗ ██║</span>   <span class="t-acc">OS</span>: NyunjaOS 1.0 (kisumu build)',
+          '<span class="t-acc">  ██╔██╗ ██║</span>   <span class="t-acc">OS</span>: NyunjaOS 1.0 (nairobi build)',
           '<span class="t-acc">  ██║╚██╗██║</span>   <span class="t-acc">Host</span>: nyunja.github.io',
           '<span class="t-acc">  ██║ ╚████║</span>   <span class="t-acc">Shell</span>: nysh 0.1',
           '<span class="t-acc">  ╚═╝  ╚═══╝</span>   <span class="t-acc">Projects</span>: ' + projects.length + ' (' + go + ' in Go)',
